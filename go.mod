@@ -3,7 +3,7 @@ module github.com/USA-RedDragon/radar-app
 go 1.27.4
 
 require (
-	fyne.io/fyne/v2 v2.8.2
+	fyne.io/fyne/v2 v2.8.3
 	fyne.io/x/fyne v0.0.0-20240421102438-d5a080914907
 )
 
